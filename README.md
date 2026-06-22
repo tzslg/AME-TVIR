@@ -82,7 +82,7 @@ The experiments are conducted on the UAV-TIRVis thermal--visible image registrat
 Please download the dataset from the official dataset page:
 
 ```text
-<DATASET_URL>
+[<DATASET_URL>](https://gitlab.cs.pub.ro/etti/dcae-public/arh/research/uav-tirvis/-/tree/main/automatedRegistration/evaluationDataset?ref_type=heads)
 ```
 
 After downloading, organize the data as follows:
